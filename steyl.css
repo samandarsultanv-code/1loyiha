@@ -1,0 +1,45 @@
+body{
+    background-color: brown;
+}
+
+.title{
+    background-color: aqua;
+    color: white;
+    text-align: center;
+}
+
+.big-box{
+    background-color: bisque;
+    text-align: center;
+}
+
+h3{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+p{
+
+}
+
+.box{
+    background-color: white;
+    width: 350px;
+    border: 2px solid black;
+    border-radius: 20px ;
+    padding: 20px 0;
+    margin: 20px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    height: 35px;
+    width: 130px;
+    border: none;
+    border-radius: 20px;
+    
+}
+
+.img{
+    border-radius: 20px;
+}
